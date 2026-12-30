@@ -105,7 +105,7 @@ curl http://127.0.0.1:8000/health
 
 ## Authors
 
-- **Abeed Rahman**
+- **Abeed Rahmam **
 - **Eldho Binu**
 - **Deon Johny**
 - **Roshan Johnson** (@roshan1805)
